@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Gestão - DB Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Mini ERP - Banco de Dados Local</h1>
+
+    <section class="container">
+        <div class="card">
+            <h3>Cadastrar Usuário</h3>
+            <input type="text" id="userName" placeholder="Nome Completo">
+            <button onclick="inserirUsuario()">Adicionar Usuário</button>
+            <table id="tableUsers">
+                <thead>
+                    <tr><th>ID</th><th>Nome</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Cadastrar Produto</h3>
+            <input type="text" id="prodName" placeholder="Nome do Produto">
+            <input type="number" id="prodPrice" placeholder="Preço (R$)">
+            <button onclick="inserirProduto()">Adicionar Produto</button>
+            <table id="tableProducts">
+                <thead>
+                    <tr><th>ID</th><th>Produto</th><th>Preço</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Gerar Pedido</h3>
+            <input type="number" id="orderUserId" placeholder="ID do Usuário">
+            <input type="number" id="orderProdId" placeholder="ID do Produto">
+            <button onclick="inserirPedido()">Fechar Pedido</button>
+            <table id="tableOrders">
+                <thead>
+                    <tr><th>ID</th><th>User ID</th><th>Prod ID</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
